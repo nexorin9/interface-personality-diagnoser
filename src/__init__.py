@@ -1,0 +1,1 @@
+"""Interface Personality Diagnoser - 主包"""

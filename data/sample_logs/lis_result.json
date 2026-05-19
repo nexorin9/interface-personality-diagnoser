@@ -1,0 +1,14 @@
+{
+  "message_type": "LIS_RESULT",
+  "message_id": "LIS20260519001",
+  "timestamp": "2026-05-19T10:30:00",
+  "patient_id": "P123456",
+  "patient_name": "张三",
+  "test_items": [
+    {"code": "WBC", "name": "白细胞计数", "value": "6.5", "unit": "10^9/L", "reference": "4.0-10.0"},
+    {"code": "RBC", "name": "红细胞计数", "value": "4.8", "unit": "10^12/L", "reference": "4.0-5.5"},
+    {"code": "PLT", "name": "血小板计数", "value": "220", "unit": "10^9/L", "reference": "100-300"}
+  ],
+  "ordering Physician": "李医生",
+  "lab": "检验科"
+}

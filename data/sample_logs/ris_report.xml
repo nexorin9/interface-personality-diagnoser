@@ -1,0 +1,34 @@
+<?xml version="1.0" ?>
+<RadiologyReport xmlns="http://www.ris.org/schemas/report" version="1.0">
+  <Header>
+    <MessageType>RAD_REPORT</MessageType>
+    <MessageID>RRPT202605191030001234</MessageID>
+    <Timestamp>2026-05-19 10:30:00</Timestamp>
+    <SendingSystem>RIS</SendingSystem>
+    <ReceivingSystem>HIS</ReceivingSystem>
+    <Facility>HOSPITAL</Facility>
+    <LanguageCode>zh-CN</LanguageCode>
+  </Header>
+  <Patient>
+    <PatientID>P123456</PatientID>
+    <PatientName>张三</PatientName>
+    <Gender>M</Gender>
+    <BirthDate>1980-05-15</BirthDate>
+  </Patient>
+  <Study>
+    <AccessionNumber>RA20260519001</AccessionNumber>
+    <ExamCode>CT</ExamCode>
+    <ExamName>计算机断层扫描</ExamName>
+    <BodyPart>胸部</BodyPart>
+    <StudyDateTime>2026-05-19 09:00:00</StudyDateTime>
+  </Study>
+  <Report>
+    <ReportID>RP123456</ReportID>
+    <Status>Final</Status>
+    <ReportDateTime>2026-05-19 10:30:00</ReportDateTime>
+    <Findings>未见急性异常。双肺清晰。心脏大小正常。</Findings>
+    <Impression>检查正常。</Impression>
+    <Radiologist>张医生</Radiologist>
+    <ReportType>诊断报告</ReportType>
+  </Report>
+</RadiologyReport>

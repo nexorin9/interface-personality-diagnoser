@@ -1,0 +1,8 @@
+{
+  "batch_id": "LIS_BATCH_20260519",
+  "timestamp": "2026-05-19T09:00:00",
+  "results": [
+    {"patient_id": "P123457", "test": "肝功能", "value": "正常", "unit": ""},
+    {"patient_id": "P123458", "test": "肾功能", "value": "正常", "unit": ""}
+  ]
+}

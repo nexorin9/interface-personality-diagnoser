@@ -1,0 +1,29 @@
+<?xml version="1.0" ?>
+<RadiologyOrder xmlns="http://www.ris.org/schemas/order" version="1.0">
+  <Header>
+    <MessageType>RAD_ORDER</MessageType>
+    <MessageID>RORD202605190900001234</MessageID>
+    <Timestamp>2026-05-19 09:00:00</Timestamp>
+    <SendingSystem>RIS</SendingSystem>
+    <ReceivingSystem>PACS01</ReceivingSystem>
+    <Facility>HOSPITAL</Facility>
+    <LanguageCode>zh-CN</LanguageCode>
+  </Header>
+  <Patient>
+    <PatientID>P123456</PatientID>
+    <PatientName>王五</PatientName>
+    <Gender>F</Gender>
+    <BirthDate>1990-03-10</BirthDate>
+    <Department>内科</Department>
+  </Patient>
+  <Order>
+    <AccessionNumber>RA20260519002</AccessionNumber>
+    <OrderType>磁共振成像</OrderType>
+    <ExamCode>MR</ExamCode>
+    <BodyPart>腰椎</BodyPart>
+    <ScheduledTime>2026-05-20 10:00:00</ScheduledTime>
+    <Priority>N</Priority>
+    <ClinicalIndication>腰痛复查</ClinicalIndication>
+    <OrderingPhysician>赵医生</OrderingPhysician>
+  </Order>
+</RadiologyOrder>
